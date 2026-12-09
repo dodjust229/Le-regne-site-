@@ -14,6 +14,7 @@ Il ne contient **aucun code, aucune maquette** : uniquement ce README et huit ph
 - baptêmes
 - mariages
 - communions
+- communications et rencontres
 - autres célébrations et événements
 
 **Caractéristiques communiquées par le propriétaire du projet :**
@@ -48,9 +49,17 @@ Un **site vitrine commercial**, moderne, élégant et accueillant. Il doit perme
 3. **Galerie**
 4. **Contact et réservation**
 
-**Direction artistique envisagée :** moderne et éditoriale, palette ivoire, blanc chaud, anthracite, champagne et beige doux.
+**Direction artistique retenue :** identité moderne, éditoriale, élégante et accueillante.
 
-> Note : la communication existante de l'établissement (affiche de l'image 08) utilise un rose magenta et de l'or, avec un logo en forme de couronne surmontant la lettre « R ». La palette du site reste une décision du propriétaire ; ce point est signalé pour qu'il soit tranché, pas pour l'imposer.
+- Ivoire : `#F6F2EA`
+- Blanc chaud : `#FFFDFA`
+- Anthracite : `#292723`
+- Champagne : `#AA895E`
+- Beige doux : `#E9E1D5`
+
+Utiliser une typographie serif élégante pour les titres et une sans-serif nette et lisible pour les textes. Garder une interface contemporaine, chaleureuse et soignée. Éviter les clichés royaux ou les couronnes comme thème graphique, l'or omniprésent, le luxe artificiel et les animations excessives. Le bouton principal de la page d'accueil doit porter le libellé **« Voir notre salle »**.
+
+L'identité graphique du site doit suivre cette direction, même si l'affiche existante utilise d'autres couleurs.
 
 Le site sera développé plus tard dans Lovable. Rien ici n'est du code applicatif.
 
@@ -134,9 +143,9 @@ Les photos viennent de WhatsApp (compression, environ 1000 à 1280 px sur le gra
 
 ---
 
-## 5. Précautions concernant `08-temoignage-tiktok.jpeg`
+## 5. Utilisation du visuel de témoignage `08-temoignage-tiktok.jpeg`
 
-- Le nom du fichier indique une origine TikTok, selon le propriétaire du projet. **L'image elle-même est une affiche graphique et ne montre aucun élément TikTok** (ni interface, ni nom de compte, ni date). Ne pas écrire « avis TikTok » ou citer un compte sans confirmation.
+- Il s'agit d'une affiche graphique de témoignage, pas d'une capture de l'interface TikTok. Ne pas la présenter comme un avis TikTok.
 - Le message est présenté comme un message privé de remerciement. **L'auteur n'est pas identifié.** Ne pas lui attribuer de nom, de prénom, de profession ou de rôle, et ne pas inventer de date, de note ou d'étoiles.
 - **Ne pas modifier, résumer, traduire ni compléter** le texte du témoignage. Soit afficher l'image telle quelle, soit reprendre la transcription ci-dessous sans changement.
 - Ne pas fabriquer d'autres témoignages à partir de celui-ci. S'il n'y en a qu'un, la section en présente un seul.
@@ -145,18 +154,18 @@ Les photos viennent de WhatsApp (compression, environ 1000 à 1280 px sur le gra
 
 > Bonjour ma chérie 🥰 je voulais vraiment te dire merci du fond du cœur. Franchement, tu as assuré ! La salle était juste trop belle, exactement comme on voulait. Dès qu'on est entrés, j'ai eu les larmes aux yeux 😭 Tout le monde nous a complimentés. La déco, la clim, le confort. Même ma belle-mère qui est très exigeante était conquise 😂 Tu nous as facilité la vie du début à la fin. On sent que tu fais les choses avec passion, et ça fait toute la différence. Merci infiniment encore. 🙏🏾
 
-**Éléments imprimés sur l'affiche** (publiés par l'établissement lui-même, **à confirmer avec lui avant d'être repris sur le site**) :
+**Informations imprimées sur l'affiche fournie par l'établissement :**
 
 - Texte : « Salle des fêtes climatisée de 300 places, équipée de jeux de lumières »
-- Réservations : (+229) 01 97 88 19 23 / 01 60 64 54 54
+- Contacts / réservations : (+229) 01 97 88 19 23 / 01 60 64 54 54
 - Adresse : Gbégamey, immeuble en face du nouveau rond point, en quittant la SONEB pour le collège Clé de la Réussite
 - Logo : couronne dorée au-dessus d'un « R », mention « SALLE DES FÊTES LE RÈGNE »
 
 ---
 
-## 6. Informations à ne pas inventer
+## 6. Informations non communiquées
 
-Aucune de ces informations n'est fournie. Si le site en a besoin, laisser un emplacement clairement marqué « à compléter » plutôt que d'écrire une valeur plausible :
+Ne pas inventer les informations ci-dessous. Si elles ne sont pas nécessaires à la compréhension du site, les omettre entièrement de l'interface publique. Ne jamais afficher de texte de remplissage comme « à compléter », « à confirmer » ou « à vérifier » :
 
 - tarifs, forfaits, acomptes, conditions de réservation ou d'annulation
 - horaires d'ouverture, calendrier ou disponibilités
@@ -178,13 +187,15 @@ De même, les photos ne montrent aucun invité : ne pas écrire de texte laissan
 1. **Utiliser les images à leur chemin exact** (section 3), sans les renommer ni les déplacer sans nécessité. Si elles doivent être copiées ailleurs pour la construction du site, conserver les noms de fichiers.
 2. **Ne pas modifier les originaux.** Pour adapter un cadrage, passer par le style d'affichage (recadrage à l'affichage) plutôt que d'écraser le fichier.
 3. **Textes alternatifs :** utiliser ceux de la section 4, ou des variantes tout aussi factuelles.
-4. **Suggestion d'usage par page** (indicative, le propriétaire reste décisionnaire) :
-   - *Accueil* : `02-gala` en image principale potentielle ; `01-anniversaire` pour l'ambiance festive.
-   - *La salle* : `02-gala`, `05-tables-rondes`, `07-longue-table` et `06-longue-table-detail` pour présenter les deux aménagements ; `03` et `04` pour les détails de décoration.
-   - *Galerie* : les sept photos de la salle ; l'affiche 08 n'a pas sa place dans une galerie de photos.
-   - *Contact et réservation* : localisation de la section 1 ; un seul témoignage possible via `08`.
-5. **Ne pas présenter comme des faits** les éléments de la section 6.
-6. En cas de doute sur une information, **ne pas la déduire d'une photo** : la marquer « à confirmer ».
+4. **Suggestion d'usage par page** :
+   - *Accueil* : `02-gala.jpeg` comme grande image principale ; `01-anniversaire.jpeg` pour illustrer l'ambiance festive. Le bouton principal est « Voir notre salle ».
+   - *La salle* : `02-gala.jpeg`, `05-tables-rondes.jpeg`, `07-longue-table.jpeg` et `06-longue-table-detail.jpeg` pour montrer les configurations ; `03` et `04` pour les détails de table.
+   - *Galerie* : présenter les sept photos de la salle. Garder l'affiche 08 dans une section témoignage indépendante.
+   - *Contact et réservation* : présenter l'adresse descriptive de la section 1 et intégrer une carte ou un lien d'itinéraire Google Maps uniquement à partir d'un repère géographique réel et vérifié. Ne pas fabriquer de coordonnées ni de lien cartographique.
+5. Les numéros imprimés sur l'affiche 08 sont des coordonnées communiquées par l'établissement : `+229 01 97 88 19 23` et `+229 01 60 64 54 54`. Les utiliser pour les coordonnées et le contact/réservation du site. Ne pas inventer de troisième numéro.
+6. Le site comporte une seule salle, d'une capacité annoncée de 300 personnes. Ne jamais créer de pages ou de cartes présentant plusieurs salles.
+7. La réservation en ligne ne doit pas simuler une disponibilité ni annoncer une réservation confirmée. Un formulaire peut préparer un message destiné au contact indiqué, mais ne doit pas prétendre l'envoyer automatiquement si aucun mécanisme d'envoi n'est réellement configuré.
+6. Ne jamais afficher de mentions telles que « à confirmer », « à compléter » ou « à vérifier ». Si une donnée non communiquée est indispensable à une fonctionnalité, ne pas activer cette fonctionnalité tant que la donnée n'est pas disponible ; conserver une présentation publique cohérente et finalisée.
 
 ---
 
